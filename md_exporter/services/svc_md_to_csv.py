@@ -70,4 +70,4 @@ def get_csv_output_encoding(csv_str: str) -> str:
     Returns:
         str: Encoding to use (utf-8 or utf-8-sig)
     """
-    return "utf-8" if csv_str.isascii() else "utf-8-sig"
+    pass

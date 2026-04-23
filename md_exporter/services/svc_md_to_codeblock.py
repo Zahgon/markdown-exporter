@@ -21,7 +21,7 @@ class CodeBlock:
 
     @property
     def code_bytes(self) -> bytes:
-        return self.code.encode("utf-8")
+        pass
 
 
 MIME_TYPE_MAP = {
@@ -77,7 +77,7 @@ def extract_code_blocks(text: str) -> list[CodeBlock]:
 
 def get_mime_type(lang_type: str) -> str:
     """Get MIME type"""
-    return MIME_TYPE_MAP.get(lang_type.lower(), "text/plain")
+    pass
 
 
 def get_suffix_by_language(lang_type: str) -> str:
